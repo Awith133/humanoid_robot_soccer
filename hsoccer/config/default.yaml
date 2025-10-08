@@ -1,0 +1,9 @@
+# Default experiment config
+sim:
+  host: "127.0.0.1"
+  port: 3100  # default for rcssserver3d
+  cycle_time_ms: 20     # check rulebook before changing
+agent:
+  team_name: "HSoccer"
+  player_number: 1
+  seed: 42

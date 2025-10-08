@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "humanoid-soccer"
+version = "0.1.0"
+description = "Greenfield scaffold for RoboCup 3D Simulation humanoid soccer agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Alex Withers"}]
+dependencies = [
+    "numpy>=1.26",
+    "pydantic>=2.6",
+    "typer>=0.12",
+    "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov>=4.0", "ruff>=0.5", "mypy>=1.10"]
+
+[project.scripts]
+hsoccer = "hsoccer.cli:app"
+
+[tool.ruff]
+line-length = 100

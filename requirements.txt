@@ -1,0 +1,11 @@
+# Only needed if you prefer pip-style installs over PEP 621
+numpy>=1.26
+pydantic>=2.6
+typer>=0.12
+rich>=13.7
+
+# dev
+pytest>=7.0
+pytest-cov>=4.0
+ruff>=0.5
+mypy>=1.10
